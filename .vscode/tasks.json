@@ -1,0 +1,22 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Typing Simulator",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"typing_simulator.py"
+			]
+		},
+		{
+			"label": "Build EXE with PyInstaller",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"build.bat"
+			]
+		}
+	]
+}
